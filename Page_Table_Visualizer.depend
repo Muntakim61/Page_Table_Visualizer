@@ -1,0 +1,49 @@
+# depslib dependency file v1.0
+1754061661 source:d:\os_project\page_table_visualizer\page_table_visualizer\pagetable.cpp
+	"PageTable.h"
+	<iostream>
+	<iomanip>
+
+1754061661 d:\os_project\page_table_visualizer\page_table_visualizer\pagetable.h
+	<vector>
+	<unordered_map>
+	"ReplacementAlgorithm.h"
+
+1754061661 d:\os_project\page_table_visualizer\page_table_visualizer\replacementalgorithm.h
+
+1754061661 source:d:\os_project\page_table_visualizer\page_table_visualizer\lru.cpp
+	"LRU.h"
+
+1754061661 d:\os_project\page_table_visualizer\page_table_visualizer\lru.h
+	"ReplacementAlgorithm.h"
+	<list>
+	<unordered_map>
+
+1754146906 source:d:\os_project\page_table_visualizer\page_table_visualizer\main.cpp
+	<iostream>
+	<vector>
+	<sstream>
+	<iomanip>
+	"PageTable.h"
+	"TLB.h"
+	"ReplacementAlgorithm.h"
+	"FIFO.h"
+	"LRU.h"
+	<thread>
+	<chrono>
+
+1754061661 d:\os_project\page_table_visualizer\page_table_visualizer\tlb.h
+	<list>
+	<unordered_set>
+
+1754061661 d:\os_project\page_table_visualizer\page_table_visualizer\fifo.h
+	"ReplacementAlgorithm.h"
+	<queue>
+	<unordered_map>
+
+1754061661 source:d:\os_project\page_table_visualizer\page_table_visualizer\tlb.cpp
+	"TLB.h"
+
+1754061661 source:d:\os_project\page_table_visualizer\page_table_visualizer\fifo.cpp
+	"FIFO.h"
+
