@@ -4,7 +4,8 @@
 #include <unordered_set>
 using namespace std;
 
-class TLB {
+class TLB
+{
 public:
     TLB(int size);
     bool lookup(int page);

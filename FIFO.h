@@ -5,15 +5,16 @@
 #include <unordered_map>
 using namespace std;
 
-class FIFO : public ReplacementAlgorithm {
+class FIFO : public ReplacementAlgorithm
+{
 public:
     FIFO(int frames);
-    void recordAccess(int page) override;
-    int chooseVictim() override;
-    std::string getName() const override;
+    void recordAccess(int page)override;
+    int chooseVictim()override;
+    string getName()const override;
 private:
     queue<int> fifoQueue;
-    unordered_map<int, bool> present;
+    unordered_map<int,bool> present;
 };
 
 #endif

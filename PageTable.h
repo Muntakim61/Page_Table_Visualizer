@@ -6,21 +6,24 @@
 #include <bits/stdc++.h>
 using namespace std;
 
-struct PageTableEntry {
-    bool present = false;
-    bool reference = false;
-    bool dirty = false;
-    int frame = -1;
+struct PageTableEntry
+{
+    bool present=false;
+    bool reference=false;
+    bool dirty=false;
+    int frame=-1;
 };
 
-class PageTable {
+class PageTable
+{
 public:
-    PageTable(int frames, ReplacementAlgorithm* algo);
+    PageTable(int frames,ReplacementAlgorithm* algo);
     bool accessPage(int page);
     void print();
     void printHistoryTable();
-    bool isPresent(int pageNumber) {
-    return table.find(pageNumber) != table.end() && table[pageNumber].present;
+    bool isPresent(int pageNumber)
+    {
+        return table.find(pageNumber)!= table.end()&& table[pageNumber].present;
     }
 
 
@@ -28,11 +31,11 @@ public:
 private:
     int totalFrames;
     ReplacementAlgorithm* algorithm;
-    unordered_map<int, PageTableEntry> table;
+    unordered_map<int,PageTableEntry> table;
     vector<int> frameUsage;
-    vector<int> referenceHistory;      // Stores page references history
-    vector<std::vector<int>> frameHistory;  // Stores snapshots of frames over time
-    vector<std::string> hitOrMissHistory;
+    vector<int> referenceHistory;
+    vector<vector<int>> frameHistory;
+    vector<string> hitOrMissHistory;
 };
 
 #endif

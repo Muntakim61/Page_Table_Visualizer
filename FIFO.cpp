@@ -4,19 +4,23 @@
 using namespace std;
 
 FIFO::FIFO(int frames) {}
-string FIFO::getName() const {
+string FIFO::getName()const
+{
     return "FIFO";
 }
-void FIFO::recordAccess(int page) {
-    if (!present[page]) {
+void FIFO::recordAccess(int page)
+{
+    if(!present[page])
+    {
         fifoQueue.push(page);
-        present[page] = true;
+        present[page]=true;
     }
 }
 
-int FIFO::chooseVictim() {
-    int victim = fifoQueue.front();
+int FIFO::chooseVictim()
+{
+    int victim=fifoQueue.front();
     fifoQueue.pop();
-    present[victim] = false;
+    present[victim]=false;
     return victim;
 }
