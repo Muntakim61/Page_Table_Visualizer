@@ -10,7 +10,7 @@ public:
     FIFO(int frames);
     void recordAccess(int page) override;
     int chooseVictim() override;
-
+    std::string getName() const override;
 private:
     queue<int> fifoQueue;
     unordered_map<int, bool> present;

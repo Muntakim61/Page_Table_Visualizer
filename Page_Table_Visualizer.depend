@@ -1,25 +1,30 @@
 # depslib dependency file v1.0
-1754061661 source:d:\os_project\page_table_visualizer\page_table_visualizer\pagetable.cpp
+1754243327 source:d:\os_project\page_table_visualizer\page_table_visualizer\pagetable.cpp
 	"PageTable.h"
 	<iostream>
 	<iomanip>
+	<bits/stdc++.h>
 
-1754061661 d:\os_project\page_table_visualizer\page_table_visualizer\pagetable.h
+1754245102 d:\os_project\page_table_visualizer\page_table_visualizer\pagetable.h
 	<vector>
 	<unordered_map>
 	"ReplacementAlgorithm.h"
+	<bits/stdc++.h>
 
-1754061661 d:\os_project\page_table_visualizer\page_table_visualizer\replacementalgorithm.h
+1754242461 d:\os_project\page_table_visualizer\page_table_visualizer\replacementalgorithm.h
+	<string>
 
-1754061661 source:d:\os_project\page_table_visualizer\page_table_visualizer\lru.cpp
+1754242480 source:d:\os_project\page_table_visualizer\page_table_visualizer\lru.cpp
 	"LRU.h"
+	<bits/stdc++.h>
+	<string>
 
-1754061661 d:\os_project\page_table_visualizer\page_table_visualizer\lru.h
+1754242538 d:\os_project\page_table_visualizer\page_table_visualizer\lru.h
 	"ReplacementAlgorithm.h"
 	<list>
 	<unordered_map>
 
-1754146906 source:d:\os_project\page_table_visualizer\page_table_visualizer\main.cpp
+1754244869 source:d:\os_project\page_table_visualizer\page_table_visualizer\main.cpp
 	<iostream>
 	<vector>
 	<sstream>
@@ -31,19 +36,22 @@
 	"LRU.h"
 	<thread>
 	<chrono>
+	<bits/stdc++.h>
 
-1754061661 d:\os_project\page_table_visualizer\page_table_visualizer\tlb.h
+1754240397 d:\os_project\page_table_visualizer\page_table_visualizer\tlb.h
 	<list>
 	<unordered_set>
 
-1754061661 d:\os_project\page_table_visualizer\page_table_visualizer\fifo.h
+1754242538 d:\os_project\page_table_visualizer\page_table_visualizer\fifo.h
 	"ReplacementAlgorithm.h"
 	<queue>
 	<unordered_map>
 
-1754061661 source:d:\os_project\page_table_visualizer\page_table_visualizer\tlb.cpp
+1754240397 source:d:\os_project\page_table_visualizer\page_table_visualizer\tlb.cpp
 	"TLB.h"
 
-1754061661 source:d:\os_project\page_table_visualizer\page_table_visualizer\fifo.cpp
+1754242482 source:d:\os_project\page_table_visualizer\page_table_visualizer\fifo.cpp
 	"FIFO.h"
+	<bits/stdc++.h>
+	<string>
 

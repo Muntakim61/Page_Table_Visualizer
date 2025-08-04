@@ -1,7 +1,12 @@
 #include "LRU.h"
+#include <bits/stdc++.h>
+#include <string>
 using namespace std;
 
 LRU::LRU(int frames) : capacity(frames) {}
+string LRU::getName() const {
+    return "LRU";
+}
 
 void LRU::recordAccess(int page) {
     if (lruMap.find(page) != lruMap.end()) {

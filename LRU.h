@@ -10,7 +10,7 @@ public:
     LRU(int frames);
     void recordAccess(int page) override;
     int chooseVictim() override;
-
+    std::string getName() const override;
 private:
     list<int> lruList;
     unordered_map<int, list<int>::iterator> lruMap;
